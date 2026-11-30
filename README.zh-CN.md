@@ -41,6 +41,7 @@
 | [OpenAI4S](https://github.com/PKU-YuanGroup/OpenAI4S) | Web、CLI | JSON 工具 + 持久 Python/R Kernel | 低成本模型、沙箱执行、BYOC 计算 | MIT |
 | [OpenScience](https://github.com/synthetic-sciences/openscience) | 浏览器工作台、CLI | 多 Provider 与开源权重模型 | 完整科研闭环、大型 Skill 库、科学数据库 | Apache-2.0 |
 | [Runcell Science](https://github.com/runcell-ai/runcell-science) | Web、Electron 桌面端 | Codex、Claude Code、Grok 运行时 | 交互式 Artifact、Notebook 与 Worktree Diff | Apache-2.0 |
+| [TheoremOS](https://github.com/HuggingMath/theorem-os) | 浏览器工作台、Linux CLI | 实时运行使用 Codex，预设回放无需模型密钥 | Lean 4 证明开发与原始目标的独立核验 | AGPL-3.0-only |
 | [Wisp Science](https://github.com/xuzhougeng/wisp-science) | Tauri 桌面端、CLI | OpenAI 兼容、Anthropic 与 ACP Agent | Rust 技术栈、持久 Python/R、生物数据库 MCP | Apache-2.0 |
 
 ## 领域、平台与工程专项项目
