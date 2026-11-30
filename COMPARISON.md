@@ -19,6 +19,7 @@ Features can change quickly, so verify details upstream before adopting a projec
 | [OpenAI4S](https://github.com/PKU-YuanGroup/OpenAI4S) | Web, CLI | Hybrid JSON tools plus persistent Python/R kernels | Low-cost providers, sandboxed execution, BYOC compute | MIT |
 | [OpenScience](https://github.com/synthetic-sciences/openscience) | Browser workspace, CLI | Multi-provider and open-weight models | Full research loop, large skill library, scientific databases | Apache-2.0 |
 | [Runcell Science](https://github.com/runcell-ai/runcell-science) | Web, Electron desktop | Codex, Claude Code, and Grok runtimes | Interactive artifacts, notebooks, and worktree diffs | Apache-2.0 |
+| [TheoremOS](https://github.com/HuggingMath/theorem-os) | Browser workbench, Linux CLI | Codex for live runs, preset replay without a model key | Lean 4 proof development and independent checking of the original goals | AGPL-3.0-only |
 | [Wisp Science](https://github.com/xuzhougeng/wisp-science) | Tauri desktop, CLI | OpenAI-compatible, Anthropic, and ACP agents | Rust stack, persistent Python/R, biological database MCPs | Apache-2.0 |
 | [Claude Science for Windows](https://github.com/JWM0203/Claude-Science-for-win) | Windows CLI | Claude Code orchestration | Coordinator/reviewer agents, connectors, and provenance | No license file |
 | [Motif](https://github.com/jvogan/motif) | Claude Science MCP App, standalone HTML | Local connector; no hosted backend | Molecular sequence editing and analysis | MIT |
