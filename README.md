@@ -42,6 +42,7 @@ across the open-source categories, see the [comparison matrix](COMPARISON.md).
 | [OpenScience](https://github.com/synthetic-sciences/openscience) | Browser workspace, CLI | Multi-provider and open-weight models | Full research loop, large skill library, scientific databases | Apache-2.0 |
 | [Runcell Science](https://github.com/runcell-ai/runcell-science) | Web, Electron desktop | Codex, Claude Code, and Grok runtimes | Interactive artifacts, notebooks, and worktree diffs | Apache-2.0 |
 | [Wisp Science](https://github.com/xuzhougeng/wisp-science) | Tauri desktop, CLI | OpenAI-compatible, Anthropic, and ACP agents | Rust stack, persistent Python/R, biological database MCPs | Apache-2.0 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | Freemium |
 
 ## Domain, platform, and engineering-focused projects
 
